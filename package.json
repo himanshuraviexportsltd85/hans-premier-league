@@ -1,0 +1,14 @@
+{
+  "name": "hans-premier-league",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cricket tournament management app",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  }
+}
